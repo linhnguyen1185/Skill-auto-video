@@ -1,4 +1,4 @@
-# Warm Explainer Edit – Skill dựng video dọc cho Claude Code
+# Skill Auto Video – Dựng video dọc tự động cho Claude Code
 
 Đưa clip quay thô cho Claude, nhận lại video 9:16 đã cắt khoảng lặng, có phụ đề 2 tầng, đồ họa chuyển động, nhạc nền và tiếng động. Phù hợp với TikTok, Reels và Shorts.
 
@@ -7,6 +7,8 @@
 | Clip thô | Sau khi dựng |
 |:---:|:---:|
 | <img src="docs/images/truoc.jpg" width="260" alt="Khung hình clip thô chưa có chữ"> | <img src="docs/images/sau.jpg" width="260" alt="Cùng khung hình sau khi thêm phụ đề"> |
+
+> Tên skill khi gọi trong Claude Code là `warm-explainer-edit`.
 
 ## Skill làm được gì
 
@@ -46,11 +48,11 @@ Skill được làm và thử trên **macOS**. Linux và Windows (qua WSL) chưa
 ### Bước 1. Tải skill về máy
 
 ```bash
-git clone https://github.com/linhnguyen1185/warm-explainer-edit.git
+git clone https://github.com/linhnguyen1185/Skill-auto-video.git
 ```
 
 ```bash
-mkdir -p ~/.claude/skills && cp -R warm-explainer-edit/warm-explainer-edit ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -R Skill-auto-video/warm-explainer-edit ~/.claude/skills/
 ```
 
 Không dùng Git? Tải [file đóng gói](dist/warm-explainer-edit.skill) rồi giải nén vào `~/.claude/skills/`:
@@ -156,4 +158,4 @@ dist/                    file .skill đóng gói sẵn
 
 **Linh Kều AI** – [github.com/linhnguyen1185](https://github.com/linhnguyen1185)
 
-Thấy lỗi hoặc có góp ý? Hãy mở một [Issue](https://github.com/linhnguyen1185/warm-explainer-edit/issues).
+Thấy lỗi hoặc có góp ý? Hãy mở một [Issue](https://github.com/linhnguyen1185/Skill-auto-video/issues).
