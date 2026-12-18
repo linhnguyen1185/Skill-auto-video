@@ -1,0 +1,386 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 39,
+ "source": "raw.mp4",
+ "sourceMatte": null,
+ "voiceVolume": 1,
+ "music": null,
+ "autoSfx": true,
+ "sfxVolume": 1,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.4,
+   "layout": "full",
+   "blurIn": true
+  },
+  {
+   "start": 3.4,
+   "end": 6.6,
+   "layout": "split",
+   "screen": "blank"
+  },
+  {
+   "start": 6.6,
+   "end": 9.4,
+   "layout": "brown"
+  },
+  {
+   "start": 9.4,
+   "end": 13.4,
+   "layout": "split",
+   "screen": null
+  },
+  {
+   "start": 13.4,
+   "end": 17,
+   "layout": "full"
+  },
+  {
+   "start": 17,
+   "end": 19.6,
+   "layout": "full",
+   "zoom": 1.06
+  },
+  {
+   "start": 19.6,
+   "end": 22.4,
+   "layout": "full"
+  },
+  {
+   "start": 22.4,
+   "end": 24.8,
+   "layout": "cream"
+  },
+  {
+   "start": 24.8,
+   "end": 27.6,
+   "layout": "full"
+  },
+  {
+   "start": 27.6,
+   "end": 30.4,
+   "layout": "brown"
+  },
+  {
+   "start": 30.4,
+   "end": 33.2,
+   "layout": "brown"
+  },
+  {
+   "start": 33.2,
+   "end": 36.4,
+   "layout": "brown"
+  },
+  {
+   "start": 36.4,
+   "end": 39,
+   "layout": "full"
+  }
+ ],
+ "punchIns": [
+  {
+   "start": 2.2,
+   "end": 3.4,
+   "scale": 1.08,
+   "origin": "50% 30%"
+  },
+  {
+   "start": 16,
+   "end": 17,
+   "scale": 1.1,
+   "origin": "50% 30%"
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.3,
+   "end": 3.4,
+   "y": 0.66,
+   "lines": [
+    {
+     "text": "từ clip quay thô",
+     "style": "small",
+     "size": 54
+    },
+    {
+     "text": "3 bước",
+     "style": "hero",
+     "at": 0.7
+    },
+    {
+     "text": "ra video hoàn chỉnh",
+     "style": "accent",
+     "at": 1.7,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "start": 3.5,
+   "end": 6.6,
+   "y": 0.5,
+   "lines": [
+    {
+     "text": "đưa *clip* vào thư mục",
+     "style": "cream"
+    },
+    {
+     "text": "rồi gõ yêu cầu",
+     "style": "creamSerif",
+     "at": 4.6
+    }
+   ]
+  },
+  {
+   "start": 9.8,
+   "end": 13.4,
+   "y": 0.52,
+   "lines": [
+    {
+     "text": "mỗi video một thư mục",
+     "style": "creamPill",
+     "size": 56
+    }
+   ]
+  },
+  {
+   "start": 13.5,
+   "end": 17,
+   "y": 0.72,
+   "lines": [
+    {
+     "text": "nhiều người nghĩ",
+     "style": "small"
+    },
+    {
+     "text": "dựng video phải khó",
+     "style": "serifBox",
+     "at": 14.2,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "start": 17.1,
+   "end": 19.6,
+   "y": 0.82,
+   "lines": [
+    {
+     "text": "cắt khoảng lặng",
+     "style": "small"
+    },
+    {
+     "text": "tự động",
+     "style": "accent",
+     "at": 17.9,
+     "size": 84
+    }
+   ]
+  },
+  {
+   "start": 24.9,
+   "end": 27.6,
+   "y": 0.6,
+   "lines": [
+    {
+     "text": "trước khi xuất",
+     "style": "small"
+    },
+    {
+     "text": "xem lại một lượt",
+     "style": "serifBox",
+     "at": 25.6
+    }
+   ]
+  },
+  {
+   "start": 36.5,
+   "end": 39,
+   "y": 0.72,
+   "lines": [
+    {
+     "text": "thấy hữu ích thì",
+     "style": "small"
+    },
+    {
+     "text": "theo dõi nhé",
+     "style": "accent",
+     "at": 37.2,
+     "size": 84
+    }
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "type": "statCard",
+   "start": 6.7,
+   "end": 9.4,
+   "label": "Từ clip thô đến video",
+   "values": [
+    "0 bước",
+    "3 bước"
+   ],
+   "switchAt": 8.0,
+   "icon": "✦"
+  },
+  {
+   "type": "folderTree",
+   "start": 9.5,
+   "end": 13.4,
+   "step": "Bước 1",
+   "root": "Video của tôi",
+   "note": "sắp xếp",
+   "children": [
+    {
+     "name": "Clip thô",
+     "sub": "quay",
+     "at": 10.3,
+     "subAt": 10.6
+    },
+    {
+     "name": "Ảnh",
+     "sub": "minh họa",
+     "at": 11,
+     "subAt": 11.3
+    },
+    {
+     "name": "Xuất",
+     "sub": "đăng",
+     "at": 11.7,
+     "subAt": 12
+    }
+   ]
+  },
+  {
+   "type": "chips",
+   "start": 17.2,
+   "end": 19.6,
+   "x": 60,
+   "y": 1060,
+   "items": [
+    {
+     "text": "cắt",
+     "at": 17.4
+    },
+    {
+     "text": "phụ đề",
+     "at": 18.0
+    },
+    {
+     "text": "nhạc",
+     "at": 18.6
+    }
+   ]
+  },
+  {
+   "type": "glassList",
+   "start": 19.7,
+   "end": 22.4,
+   "y": 1180,
+   "items": [
+    {
+     "text": "Phải giỏi phần mềm",
+     "at": 19.8,
+     "strikeAt": 20.8
+    },
+    {
+     "text": "Phải có máy xịn",
+     "at": 20.2,
+     "strikeAt": 21.2
+    },
+    {
+     "text": "Phải thuê người dựng",
+     "at": 20.6,
+     "strikeAt": 21.6
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "start": 22.4,
+   "end": 24.8,
+   "label": "đang xuất video",
+   "from": 0,
+   "to": 100,
+   "countAt": 22.8,
+   "countFrames": 26
+  },
+  {
+   "type": "checklist",
+   "start": 24.9,
+   "end": 27.6,
+   "y": 1500,
+   "title": "Kiểm tra nhanh:",
+   "items": [
+    {
+     "text": "chính tả phụ đề",
+     "checkAt": 25.8
+    },
+    {
+     "text": "âm lượng giọng và nhạc",
+     "checkAt": 26.5
+    }
+   ]
+  },
+  {
+   "type": "vsCards",
+   "start": 27.6,
+   "end": 30.4,
+   "rightAt": 28.8,
+   "left": {
+    "big": "bằng tay",
+    "label": "TRƯỚC",
+    "sub": "kéo từng đoạn"
+   },
+   "right": {
+    "big": "tự động",
+    "label": "SAU",
+    "sub": "chỉ cần duyệt"
+   }
+  },
+  {
+   "type": "quote",
+   "start": 30.45,
+   "end": 33.2,
+   "lines": [
+    {
+     "text": "nói điều",
+     "at": 30.6
+    },
+    {
+     "text": "*bạn biết*",
+     "at": 31.1
+    },
+    {
+     "text": "_rõ nhất_",
+     "at": 31.7
+    }
+   ]
+  },
+  {
+   "type": "commentCard",
+   "start": 33.3,
+   "end": 36.4,
+   "typeAt": 34.2,
+   "typed": "Cho mình xin tài liệu",
+   "caption": "Bình luận để nhận hướng dẫn",
+   "cardTitle": "Tài liệu hướng dẫn",
+   "cardSub": "Cài đặt  ·  Sử dụng"
+  },
+  {
+   "type": "followCard",
+   "start": 36.5,
+   "end": 39,
+   "y": 200,
+   "name": "Tên Kênh Của Bạn",
+   "handle": "@handle",
+   "logo": "▶",
+   "clickAt": 37.8
+  }
+ ],
+ "sfx": []
+}

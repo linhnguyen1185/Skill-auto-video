@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+.DS_Store
+out/
+*.env
+transcript.json
+raw*.mp4

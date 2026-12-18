@@ -1,0 +1,169 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 8.81,
+ "source": "raw.mp4",
+ "sourceMatte": null,
+ "music": {
+  "file": "music.wav",
+  "volume": 0.1
+ },
+ "autoSfx": true,
+ "sfxVolume": 1,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.3,
+   "layout": "full",
+   "blurIn": true
+  },
+  {
+   "start": 2.3,
+   "end": 3.78,
+   "layout": "brown"
+  },
+  {
+   "start": 3.78,
+   "end": 4.76,
+   "layout": "full",
+   "zoom": 1.08
+  },
+  {
+   "start": 4.76,
+   "end": 7.0,
+   "layout": "split",
+   "screen": null
+  },
+  {
+   "start": 7.0,
+   "end": 8.81,
+   "layout": "full",
+   "zoom": 1.0
+  }
+ ],
+ "punchIns": [
+  {
+   "start": 1.22,
+   "end": 2.3,
+   "scale": 1.08,
+   "origin": "50% 30%"
+  },
+  {
+   "start": 8.18,
+   "end": 8.81,
+   "scale": 1.12,
+   "origin": "50% 30%"
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.05,
+   "end": 2.3,
+   "y": 0.72,
+   "lines": [
+    {
+     "text": "chỉ với công cụ",
+     "style": "small",
+     "size": 54
+    },
+    {
+     "text": "*Muse* của Facebook",
+     "style": "serif",
+     "at": 1.22
+    }
+   ]
+  },
+  {
+   "start": 3.84,
+   "end": 4.76,
+   "y": 0.74,
+   "lines": [
+    {
+     "text": "triển khai",
+     "style": "small",
+     "size": 54
+    },
+    {
+     "text": "hiệu quả",
+     "style": "accent",
+     "at": 4.2
+    }
+   ]
+  },
+  {
+   "start": 7.04,
+   "end": 8.81,
+   "y": 0.66,
+   "lines": [
+    {
+     "text": "tự vận hành bằng",
+     "style": "small",
+     "size": 54
+    },
+    {
+     "text": "*agent*",
+     "style": "serif",
+     "at": 8.18,
+     "size": 96
+    }
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "type": "quote",
+   "start": 2.36,
+   "end": 3.78,
+   "lines": [
+    {
+     "text": "bạn có",
+     "at": 2.42
+    },
+    {
+     "text": "*bộ não*",
+     "at": 2.76
+    },
+    {
+     "text": "_thứ hai_",
+     "at": 3.1
+    }
+   ]
+  },
+  {
+   "type": "folderTree",
+   "start": 4.8,
+   "end": 7.0,
+   "step": "Cách xây dựng",
+   "root": "Phòng Marketing",
+   "note": "tự vận hành",
+   "children": [
+    {
+     "name": "Content",
+     "sub": "agent",
+     "at": 5.5,
+     "subAt": 5.7
+    },
+    {
+     "name": "Quảng cáo",
+     "sub": "agent",
+     "at": 5.95,
+     "subAt": 6.15
+    },
+    {
+     "name": "Báo cáo",
+     "sub": "agent",
+     "at": 6.4,
+     "subAt": 6.6
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 8.14,
+   "file": "sfx/impact.wav",
+   "volume": 0.6
+  }
+ ]
+}
